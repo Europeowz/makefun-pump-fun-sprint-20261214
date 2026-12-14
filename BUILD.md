@@ -18,7 +18,7 @@ The first version was a 40-slot momentum bot (buy rising curves, pyramid, trail)
 ## Verification (grade-local, --driver process)
 
 - Scalper v2 dev grade: **−0.29 SOL** (90% interval −0.43..−0.15), 526 fills over 195 coins, 263 round trips, win rate 15.2%, max drawdown 2.9%, 0 rejected, 6 failed. **Guardrails met.** Fees 0.215 SOL curve + 0.056 SOL tx. Beats the house sniper (−0.48) and momentum (−9.42) on the dev window. Two executions reproduced byte for byte.
-- Stress (10 rebuilt copies): pending at BUILD.md write time — see state note when it lands.
+- Stress (10 rebuilt copies of the dev window): median −0.34 SOL, p10 −0.39, p90 −0.26; 10 of 10 copies lost money; the dev score (−0.29) sits above 8 of 10. The small loss is consistent, not a fluke of one window's coins — fee drag (~0.27 SOL/run) is the whole deficit; gross trading PnL is ≈ breakeven. No further tuning this round: the bot is still the best variant tested, and the final window is different data.
 
 ## Revision history (this session)
 
